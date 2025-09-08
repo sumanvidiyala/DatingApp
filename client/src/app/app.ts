@@ -1,6 +1,7 @@
 import { HttpClient } from '@angular/common/http';
 import { Component, inject, OnInit, signal } from '@angular/core';
 import { lastValueFrom } from 'rxjs';
+import { createAction, createReducer } from '@ngrx/store';
 
 @Component({
   selector: 'app-root',
